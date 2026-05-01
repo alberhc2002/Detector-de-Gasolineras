@@ -1,0 +1,21 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:16,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+NAVARRA,VALTIERRA,VALTIERRA                ,31514,"PS DE LA RIBERA, 215 (NA-134 km 19)",I,29/11/2025 12:20,"1,519",REPSOL,P,dm,L-V: 06:30-20:00  S: 08:00-13:00,L-V: 06:30-20:00 (P)  S: 08:00-13:00 (P)
+NAVARRA,TUDELA,TUDELA                   ,31500,"AVENIDA ZARAGOZA, 48",D,29/11/2025 06:00,"1,549",REPSOL,P,dm,L-D: 24H,"L: 00:00-06:00 (D), 06:00-21:59 (P), 21:59-23:59 (D)  M-J: 00:00-05:59 (D), 05:59-21:59 (P), 21:59-23:59 (D)  V: 00:00-05:59 (D), 05:59-22:59 (P), 22:59-23:59 (D)  S: 00:00-06:59 (D), 06:59-22:59 (P), 22:59-23:59 (D)  D: 00:00-06:59 (D), 06:59-21:59 (P), 21:59-23:59 (D)"
+NAVARRA,VIANA,VIANA                    ,31230,"AVENIDA SAN LUIS GONZAGA, 3",I,28/11/2025 11:07,"1,609",REPSOL,P,dm,L-S: 07:00-23:00,L-S: 07:00-23:00 (P)
+NAVARRA,SAN ADRIÁN,SAN ADRIAN               ,31570,"CARRETERA NA-134 KM. 51,7",D,30/11/2025 17:00,"1,619",REPSOL,P,OM,L-D: 06:00-21:30,L-D: 06:00-21:30 (P)
+NAVARRA,VALTIERRA,VALTIERRA                ,31514,"AU A-15, 14",I,30/11/2025 16:00,"1,619",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+NAVARRA,VALTIERRA,VALTIERRA                ,31514,"AU A-15, 14",D,30/11/2025 16:00,"1,619",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+NAVARRA,ARAITZ,ARRIBE                   ,31891,"CALLE ORELLA, S/N",D,30/11/2025 00:00,"1,619",REPSOL,P,OM,L-D: 08:00-13:00 y 16:00-21:00,"L-D: 08:00-13:00 (A), 16:00-21:00 (A)"
+NAVARRA,BERA/VERA DE BIDASOA,BERA / VERA DE BIDASOA   ,31780,"CARRETERA NA-121A KM. 77,3",D,30/11/2025 00:00,"1,629",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+NAVARRA,CASCANTE,CASCANTE                 ,31520,"CR N-121  C, 10",D,30/11/2025 17:00,"1,629",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+NAVARRA,BERIÁIN,BERIAIN,31195,"CTRA. N-121 km 9,5",N,29/11/2025 00:00,"1,631",IDS,P,dm,L-D: 24H,L-D: 24H (A)
+NAVARRA,ALTSASU/ALSASUA,ALTSASU/ALSASUA          ,31800,CARRETERA N-I KM. 398,N,29/11/2025 00:00,"1,636",IDS,P,dm,L-D: 24H,L-D: 24H (A)
+NAVARRA,TAFALLA,TAFALLA                  ,31300,"CR N-121, 38,1",D,29/11/2025 01:30,"1,639",BP TAFALLA,P,OM,L-D: 24H,L-D: 24H (A)
+NAVARRA,BERRIOZAR,BERRIOZAR                ,31013,CARRETERA AVD. GUIPUZCOA N-240 KM. 4,D,30/11/2025 16:00,"1,639",REPSOL,P,OM,L-D: 06:00-22:00,No disponible
+NAVARRA,IZA,ZUASTI                   ,31892,"AU A-15, 98,5",D,30/11/2025 16:00,"1,659",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+NAVARRA,FONTELLAS,FONTELLAS                ,31512,AUTOPISTA A-68 KM. 222,D,30/11/2025 17:00,"1,659",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+NAVARRA,BERA/VERA DE BIDASOA,BERA / VERA DE BIDASOA   ,31780,"POLIGONO ZALAIN, 5",N,28/11/2025 09:56,"1,669",BP,P,dm,L-D: 24H,L-D: 24H (A)
+NAVARRA,ALTSASU/ALSASUA,ALTSASU/ALSASUA          ,31800,AUTOVIA A 1 KM. 401,I,30/11/2025 14:00,"1,679",GALP,P,OM,L-D: 24H,L-D: 24H (A)

@@ -1,0 +1,9 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:16,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+PALENCIA,PALENCIA,PALENCIA                 ,34005,"CARRETERA C-615 KM. 2,3",D,30/11/2025 17:00,"1,619",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+PALENCIA,PALENCIA,PALENCIA                 ,34003,"AVENIDA CAMPOS GOTICOS, 6",N,30/11/2025 00:00,"1,629",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (P)
+PALENCIA,DUEÑAS,DUEÑAS                   ,34210,"CARRETERA N-620 KM. 88,9",I,30/11/2025 16:00,"1,649",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+PALENCIA,AGUILAR DE CAMPOO,AGUILAR DE CAMPOO        ,34800,"AVENIDA GENERALISIMO, 111",D,30/11/2025 17:00,"1,649",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+PALENCIA,AGUILAR DE CAMPOO,AGUILAR DE CAMPOO        ,34800,"AUTOVIA A-67 KM. 116,600",I,30/11/2025 17:00,"1,649",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)

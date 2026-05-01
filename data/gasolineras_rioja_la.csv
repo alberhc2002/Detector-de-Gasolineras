@@ -1,0 +1,14 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:16,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+RIOJA (LA),PRADEJÓN,PRADEJON                 ,26510,"CARRETERA COMARCAL LO 640 KM. 0,8",D,30/11/2025 00:00,"1,579",REPSOL,P,OM,L-V: 07:00-21:00  S: 08:00-14:00,L-V: 07:00-21:00 (A)  S: 08:00-14:00 (A)
+RIOJA (LA),CALAHORRA,CALAHORRA                ,26500,"CL AVENIDA NUMANCIA, S.N.",D,30/11/2025 00:00,"1,589",CAMPSA,P,OM,L-V: 08:00-20:00  S: 08:00-15:00,L-V: 08:00-20:00 (A)  S: 08:00-15:00 (A)
+RIOJA (LA),CALAHORRA,CALAHORRA                ,26500,"AUTOPISTA AP-68 KM. 176,9",D,30/11/2025 16:00,"1,599",PETRONOR,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (A)
+RIOJA (LA),LOGROÑO,LOGROÑO                  ,26006,"AU AP-68, 136,2",D,30/11/2025 16:00,"1,599",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+RIOJA (LA),ALFARO,ALFARO                   ,26540,"AVENIDA AVDA. ZARAGOZA, 15",D,30/11/2025 00:00,"1,609",REPSOL SA,P,OM,L-V: 08:00-15:00,L-V: 08:00-15:00 (P)
+RIOJA (LA),ALFARO,ALFARO                   ,26540,"CARRETERA CTRA. NACIONAL N-232 KM.337,80 KM. 337,80",I,30/11/2025 00:00,"1,609",REPSOL SA,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (P)
+RIOJA (LA),CERVERA DEL RÍO ALHAMA,CERVERA DEL RIO ALHAMA   ,26520,CARRETERA LR-123 KM. 11,D,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-S: 08:00-15:00 y 16:00-20:00,No disponible
+RIOJA (LA),LOGROÑO,LOGROÑO                  ,26006,"CALLE PIQUERAS, 22",D,30/11/2025 00:00,"1,619",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (P)
+RIOJA (LA),LOGROÑO,LOGROÑO                  ,26006,"CL AVENIDA DE MADRID, 25",D,30/11/2025 17:00,"1,625",REPSOL,P,OM,L-D: 00:00-23:00,"L-D: 00:00-07:00 (A), 07:00-23:00 (P)"
+RIOJA (LA),LOGROÑO,LOGROÑO                  ,26006,"AVENIDA ARAGON, 7",D,28/11/2025 06:00,"1,629",REPSOL,P,dm,L-D: 06:00-22:00,L-D: 06:00-22:00 (P)

@@ -1,0 +1,10 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:16,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+OURENSE,PEREIRO DE AGUIAR (O),DERRASA (A)              ,32792,"CARRETERA OU-536 KM. 7,9",D,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-D: 06:00-23:00,L-D: 06:00-23:00 (A)
+OURENSE,SAN CIBRAO DAS VIÑAS,SAN CIBRAO DAS VIÑAS     ,32911,"CALLE PONTE SEVILLA, 18",N,30/11/2025 06:00,"1,599",REPSOL,P,dm,L-D: 06:00-23:00,L-D: 06:00-23:00 (P)
+OURENSE,RIÓS,RIOS                     ,32611,"LUGAR RIOS, ",D,24/11/2025 15:01,"1,610",REPSOL,P,dm,L-D: 24H,L-D: 24H (A)
+OURENSE,VIANA DO BOLO,VIANA DO BOLO            ,32550,CARRETERA GUDIÑA-LALIN KM. 21,I,28/11/2025 00:00,"1,619",REPSOL,P,dm,L-V: 07:30-22:00  S: 08:00-22:00  D: 09:00-21:00,L-V: 07:30-22:00 (P)  S: 08:00-22:00 (P)  D: 09:00-21:00 (P)
+OURENSE,SAN CRISTOVO DE CEA,CEA                      ,32130,"CARRETERA N-525, KM 261 KM. 261",I,28/11/2025 00:00,"1,629",REPSOL,P,dm,L-V: 07:00-23:00  S: 07:00-22:00,L-V: 07:00-23:00 (P)  S: 07:00-22:00 (P)
+OURENSE,XINZO DE LIMIA,XINZO DE LIMIA           ,32630,"CL A DEVESA, S.N.",I,29/11/2025 15:00,"1,639",REPSOL,P,dm,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)

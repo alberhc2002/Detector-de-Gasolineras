@@ -1,0 +1,20 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:16,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+SEVILLA,SANLÚCAR LA MAYOR,SANLUCAR LA MAYOR        ,41800,"CALLE CRISTOBAL COLON, 49",D,28/11/2025 08:26,"1,589",CAMPSA,P,dm,L-D: 24H,L-D: 24H (A)
+SEVILLA,PUEBLA DE CAZALLA (LA),PUEBLA DE CAZALLA (LA)   ,41540,"CARRETERA NACIONAL 334 KM. 69,2",D,28/11/2025 08:51,"1,629",REPSOL,P,dm,L-V: 06:00-21:00  S: 07:00-21:00  D: 07:00-14:00,L-V: 06:00-21:00 (P)  S: 07:00-21:00 (P)  D: 07:00-14:00 (P)
+SEVILLA,ESTEPA,ESTEPA                   ,41560,"CR A-92, 110,1",I,30/11/2025 14:00,"1,639",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+SEVILLA,TOMARES,TOMARES                  ,41940,"CARRETERA SE-617 KM. 3,3",I,28/11/2025 09:56,"1,639",REPSOL,P,dm,L-D: 06:30-22:30,L-D: 06:30-22:30 (A)
+SEVILLA,RINCONADA (LA),SAN JOSE DE LA RINCONADA ,41300,"CR SE-118, 2,5",I,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-V: 06:00-23:00  S-D: 07:00-23:00,L-V: 06:00-23:00 (A)  S-D: 07:00-23:00 (A)
+SEVILLA,OSUNA,OSUNA                    ,41640,"CARRETERA N-334 KM. 85,42",D,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+SEVILLA,SEVILLA,SEVILLA                  ,41007,"CR N-4, 537,6",D,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+SEVILLA,SEVILLA,SEVILLA                  ,41007,"CR N-4, 537,6",I,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+SEVILLA,SEVILLA,SEVILLA                  ,41008,"CARRETERA SE-30 (CRTRA. VALDEZORRAS) KM. 0,1",D,30/11/2025 14:00,"1,649",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+SEVILLA,VALENCINA DE LA CONCEPCIÓN,VALENCINA CONCEPCION     ,41907,"CARRETERA SE-510 KM. 3,8",D,30/11/2025 14:00,"1,649",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+SEVILLA,CAMAS,CAMAS                    ,41900,"CR SE-610, 0,9",D,30/11/2025 17:00,"1,649",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+SEVILLA,GARROBO (EL),GARROBO (EL)             ,41888,CARRETERA NACIONAL 630 KM. 781,D,30/11/2025 00:00,"1,649",REPSOL,P,OM,L-D: 06:00-00:00,L-D: 06:00-00:00 (A)
+SEVILLA,VALENCINA DE LA CONCEPCIÓN,VALENCINA CONCEPCION     ,41907,"AVENIDA DOLMENES DE VALENCINA, 6",D,30/11/2025 08:30,"1,649",REPSOL,P,dm,L-D: 24H,L-D: 24H (A)
+SEVILLA,SEVILLA,SEVILLA                  ,41012,"CR N-4, 544",D,30/11/2025 17:00,"1,669",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+SEVILLA,BORMUJOS,BORMUJOS                 ,41930,"CARRETERA SE-625 KM. 1,150",I,30/11/2025 17:00,"1,669",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+SEVILLA,SEVILLA,SEVILLA                  ,41006,"POLIGONO INDUSTRIAL LA NEGRILLA, PERITO, 6 -  PARC",D,30/11/2025 00:00,"1,735",MOEVE,P,OM,L-D: 24H,L-D: 24H (A)

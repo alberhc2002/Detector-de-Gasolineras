@@ -1,0 +1,20 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:13,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+ARABA/ÁLAVA,ASPARRENA,ARAIA                    ,01250,"CALLE DEIDA, 6",D,28/11/2025 09:28,"1,608",ADS,P,dm,L-D: 24H,L-D: 24H (A)
+ARABA/ÁLAVA,LABASTIDA,SALINILLAS DE BURADON    ,01212,CARRETERA N-124 KM. 35,I,29/11/2025 00:00,"1,619",REPSOL,P,OM,L-V: 07:00-21:45  S-D: 08:00-21:45,L-V: 07:00-21:45 (P)  S-D: 08:00-21:45 (P)
+ARABA/ÁLAVA,LLODIO,LAUDIO/LLODIO            ,01400,"CL ARETA, 2",D,30/11/2025 17:00,"1,629",PETRONOR,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (P)
+ARABA/ÁLAVA,ARRAZUA-UBARRUNDIA,ZURBANO                  ,01520,AUTOVIA N-1 km 358,D,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 06:00-22:00,No disponible
+ARABA/ÁLAVA,VITORIA-GASTEIZ,VITORIA-GASTEIZ          ,01013,"CALLE BETOÑO, 1",D,30/11/2025 00:00,"1,639",PETRONOR,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+ARABA/ÁLAVA,ZUIA,ALTUBE                   ,01139,"AU AP-68, 36",I,30/11/2025 16:00,"1,639",PETRONOR,P,OM,L-D: 06:00-23:00,L-D: 06:00-23:00 (A)
+ARABA/ÁLAVA,ZUIA,ALTUBE                   ,01139,"AU AP-68, 36",D,30/11/2025 16:00,"1,639",REPSOL,P,OM,L-D: 06:00-23:00,L-D: 06:00-23:00 (A)
+ARABA/ÁLAVA,RIBERA BAJA/ERRIBERA BEITIA,IGAY                     ,01213,"AU AP-68, 63  D",D,30/11/2025 16:00,"1,639",PETRONOR,P,OM,L-D: 24H,L-D: 24H (A)
+ARABA/ÁLAVA,RIBERA BAJA/ERRIBERA BEITIA,IGAY                     ,01213,"AU AP-68, 63,5",I,30/11/2025 16:00,"1,639",PETRONOR,P,OM,L-D: 24H,L-D: 24H (A)
+ARABA/ÁLAVA,VITORIA-GASTEIZ,VITORIA-GASTEIZ          ,01008,"CALLE PORTAL DE CASTILLA, 32",D,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 06:30-22:30,L-D: 06:30-22:30 (P)
+ARABA/ÁLAVA,VITORIA-GASTEIZ,VITORIA-GASTEIZ          ,01002,"CL PORTAL DE ELORRIAGA,17",D,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-S: 06:00-22:00  D: 07:00-22:00,L-V: 06:00-22:00 (P)  S: 06:00-22:00 (A)  D: 07:00-22:00 (A)
+ARABA/ÁLAVA,VITORIA-GASTEIZ,VITORIA-GASTEIZ          ,01195,"CL AVENIDA HUETOS, 81",I,30/11/2025 00:00,"1,649",PETRONOR,P,OM,L-D: 06:00-23:00,L-D: 06:00-23:00 (A)
+ARABA/ÁLAVA,VITORIA-GASTEIZ,LOPIDANA                 ,01196,"CR N-1, 350,5",D,30/11/2025 16:00,"1,659",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+ARABA/ÁLAVA,VITORIA-GASTEIZ,LOPIDANA                 ,01196,"CR N-1, 350,5",I,30/11/2025 16:00,"1,659",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+ARABA/ÁLAVA,SAN MILLÁN/DONEMILIAGA,DURRUMA/SAN ROMAN DE SAN ,01207,"CALLE POLIGONO OKITURRI, 4",D,30/11/2025 00:00,"1,759",MOEVE,P,OM,L-D: 24H,L-D: 24H (A)
+ARABA/ÁLAVA,RIBERA BAJA/ERRIBERA BEITIA,RIBABELLOSA              ,01213,"AVENIDA ALAVA, 12",D,29/11/2025 00:01,"1,909",EESS DYNEFF,P,dm,L-D: 24H,L-D: 24H (A)

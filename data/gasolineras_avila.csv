@@ -1,0 +1,11 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:14,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+ÁVILA,BLASCOSANCHO,BLASCOSANCHO             ,05290,CARRETERA CL 507 KM 3.200 KM. 3200,I,30/11/2025 00:00,"1,579",REPSOL,P,OM,L-V: 07:00-19:50  S: 08:00-14:00  D: 09:15-19:45,L-V: 07:00-19:50 (A)  S: 08:00-14:00 (A)  D: 09:15-19:45 (A)
+ÁVILA,ÁVILA,AVILA                    ,05001,"AVENIDA MADRID, 4",N,30/11/2025 00:00,"1,579",REPSOL,P,OM,L-J: 07:00-23:00  V: 07:00-01:00  S: 05:00-01:00  D: 05:00-23:00,No disponible
+ÁVILA,ARÉVALO,AREVALO                  ,05200,CR N-6 123   A,D,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-V: 07:00-23:00  S: 07:00-15:00,L-V: 07:00-23:00 (P)  S: 07:00-15:00 (P)
+ÁVILA,ESPINOSA DE LOS CABALLEROS,ESPINOSA DE LOS CABALLEROS,05296,"CR A-6, 118,5",D,30/11/2025 16:00,"1,599",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (A)
+ÁVILA,NAVAS DEL MARQUÉS (LAS),NAVAS DEL MARQUES (LAS)  ,05230,"POLIGONO AVDA PARALELA, ",D,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-V: 06:00-22:00  S-D: 07:00-22:00,No disponible
+ÁVILA,ÁVILA,AVILA                    ,05004,"AVENIDA JUAN CARLOS I, S/N",I,19/11/2025 22:42,"1,619",REPSOL,P,dm,L: 07:00-23:00,L: 07:00-23:00 (P)
+ÁVILA,PEDRO BERNARDO,PEDRO BERNARDO           ,05470,"CR C-501 106,3",D,24/11/2025 09:59,"1,629",REPSOL,P,dm,L-D: 07:00-22:00,L-D: 07:00-22:00 (P)

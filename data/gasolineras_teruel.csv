@@ -1,0 +1,13 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:16,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+TERUEL,ANDORRA,ANDORRA                  ,44500,"AVENIDA ALBALATE, 7",D,27/11/2025 10:54,"1,573",REPSOL,P,dm,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+TERUEL,ALCORISA,ALCORISA                 ,44550,"CR N-211, 212,5",I,30/11/2025 16:00,"1,579",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+TERUEL,UTRILLAS,UTRILLAS                 ,44760,"CR N-420 653,1",D,26/11/2025 10:27,"1,599",REPSOL,P,dm,L-S: 07:00-22:00  D: 08:00-22:00,L-S: 07:00-22:00 (A)  D: 08:00-22:00 (A)
+TERUEL,FERRERUELA DE HUERVA,FERRERUELA DE HUERVA     ,44490,AUTOVIA A-23 KM. 202,D,30/11/2025 16:00,"1,609",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+TERUEL,ALCAÑIZ,ALCAÑIZ                  ,44600,"AVENIDA ZARAGOZA, 100",D,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-D: 06:00-22:45,L-D: 06:00-22:45 (A)
+TERUEL,SANTA EULALIA,SANTA EULALIA            ,44360,CARRETERA SAGUNTO A BURGOS KM. 150,I,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-D: 06:00-23:00,L-D: 06:00-23:00 (P)
+TERUEL,PUEBLA DE HÍJAR (LA),PUEBLA DE HIJAR (LA)     ,44510,CARRETERA N-232    P.KM. 170.2 KM. ,I,28/11/2025 00:00,"1,625",REPSOL,P,dm,L-V: 06:00-22:00  S: 07:00-22:00  D: 08:00-22:00,L-V: 06:00-22:00 (P)  S: 07:00-22:00 (P)  D: 08:00-22:00 (P)
+TERUEL,MONTALBÁN,MONTALBAN                ,44700,"CARRETERA NAC. 211, KM. 165,6 KM. ",D,24/11/2025 08:48,"1,629",REPSOL,P,dm,L-D: 08:00-20:00,L-D: 08:00-20:00 (P)
+TERUEL,MONROYO,MONROYO                  ,44652,"TRAVESÍA N232A, ",I,24/11/2025 00:00,"1,639",REPSOL,P,dm,L-D: 24H,"L-V: 00:00-08:00 (D), 08:00-20:00 (P), 20:00-23:59 (D)  S-D: 00:00-10:00 (D), 10:00-20:00 (P), 20:00-23:59 (D)"

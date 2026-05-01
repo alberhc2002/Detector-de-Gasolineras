@@ -1,0 +1,13 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:16,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+SALAMANCA,SANCTI-SPÍRITUS,SANCTI-SPIRITUS          ,37470,"PARC LOS MIRADORES, 29",N,28/11/2025 09:30,"1,598",ADS,P,dm,L-D: 24H,L-D: 24H (A)
+SALAMANCA,MASUECO,MASUECO                  ,37251,CARRETERA SA-314 KM. ,I,24/11/2025 09:10,"1,609",REPSOL,P,dm,L-D: 24H,"L-J: 00:00-08:00 (D), 08:00-13:30 (A), 13:30-15:45 (D), 15:45-20:00 (A), 20:00-23:59 (D)  V: 00:00-08:00 (D), 08:00-13:30 (A), 13:30-15:45 (D), 15:45-17:00 (A), 17:00-23:59 (D)  S: 00:00-10:00 (D), 10:00-14:00 (A), 14:00-23:59 (D)  D: 24H (D)"
+SALAMANCA,VILLAMAYOR,VILLAMAYOR               ,37185,"CR C-300 5,4",D,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+SALAMANCA,VILLARES DE LA REINA,VILLARES DE LA REINA     ,37184,CL CTRA.VALLADOLIDPG.LOS VILLA 2   D,D,30/11/2025 16:00,"1,619",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+SALAMANCA,SALAMANCA,SALAMANCA                ,37007,"CALLE ANTONIO LOPEZ BORRASCA, 2",D,30/11/2025 17:00,"1,629",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (A)
+SALAMANCA,BÉJAR,BEJAR                    ,37700,"CL CRTA DE SALAMANCA, 3",D,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 24H,L-D: 24H (P)
+SALAMANCA,BÉJAR,BEJAR                    ,37700,CARRETERA N-630 KM. 412,D,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+SALAMANCA,CARBAJOSA DE LA SAGRADA,CARBAJOSA DE LA SAGRADA  ,37188,"CALLE SEGUNDA, 9",I,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-D: 24H,L-D: 24H (P)
+SALAMANCA,CIUDAD RODRIGO,CIUDAD RODRIGO           ,37500,"AVENIDA SALAMANCA, S/N",I,30/11/2025 17:00,"1,649",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)

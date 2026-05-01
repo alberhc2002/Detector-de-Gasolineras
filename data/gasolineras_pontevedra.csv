@@ -1,0 +1,16 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:16,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+PONTEVEDRA,TUI,TUI                      ,36700,"AVENIDA PORTUGAL, S/N",I,26/11/2025 14:00,"1,589",REPSOL,P,dm,L-D: 24H,"L-D: 00:00-06:00 (A), 06:00-23:59 (P)"
+PONTEVEDRA,VIGO,VIGO                     ,36204,"AVENIDA DE MADRID, 66",D,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (A)
+PONTEVEDRA,VIGO,VIGO                     ,36208,CL EXPLANADA DE BOUZAS (2ª GLORIETA,D,30/11/2025 16:00,"1,619",REPSOL,P,OM,L-D: 06:30-22:30,L-D: 06:30-22:30 (A)
+PONTEVEDRA,VIGO,VIGO                     ,36213,"AVENIDA RICARDO MELLA, S/N",I,29/11/2025 11:28,"1,619",REPSOL,P,dm,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+PONTEVEDRA,GUARDA (A),SALCIDOS                 ,36789,"CL SAN ROQUE, 33",I,24/11/2025 00:00,"1,629",REPSOL,P,dm,L-D: 24H,L-D: 24H (P)
+PONTEVEDRA,PONTEVEDRA,PINO BORA,36154,CARRETERA LA HERMIDA -MARCON KM. 3,D,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-V: 07:00-22:30  S: 07:30-22:30  D: 09:30-22:00,L-V: 07:00-22:30 (P)  S: 07:30-22:30 (P)  D: 09:30-22:00 (P)
+PONTEVEDRA,PONTE CALDELAS,PONTECALDELAS            ,36820,PAZOS S/N (NACIONAL 255 km 1),I,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-S: 07:00-23:00  D: 08:00-23:00,No disponible
+PONTEVEDRA,REDONDELA,REDONDELA                ,36800,"AVENIDA SANTA MARINA, 98",D,28/11/2025 10:24,"1,649",REPSOL,P,dm,L-V: 06:00-22:00  S-D: 08:00-00:00,L-V: 06:00-22:00 (P)  S-D: 08:00-23:59 (P)
+PONTEVEDRA,REDONDELA,REDONDELA                ,36800,"AVENIDA SANTA MARINA, 98",I,28/11/2025 10:24,"1,649",REPSOL,P,dm,L-V: 07:00-00:00  S-D: 07:00-23:00,L-V: 07:00-23:59 (P)  S-D: 07:00-23:00 (P)
+PONTEVEDRA,MOS,TAMEIGA (SAN MARTIÑO),36416,"AVENIDA PEINADOR, 49",D,27/11/2025 00:21,"1,649",REPSOL,P,dm,L-V: 06:00-23:00  S-D: 08:00-23:00,L-V: 06:00-23:00 (A)  S-D: 08:00-23:00 (A)
+PONTEVEDRA,POIO,POIO,36994,"AVENIDA ENCOIRADOS, S/N",I,24/11/2025 15:00,"1,659",REPSOL,P,dm,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+PONTEVEDRA,VIGO,VIGO                     ,36203,"PLAZA DE ESPAÑA, 0",N,28/11/2025 10:24,"1,689",REPSOL,P,dm,L-D: 24H,L-D: 24H (P)

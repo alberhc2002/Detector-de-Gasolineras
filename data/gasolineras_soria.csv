@@ -1,0 +1,12 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:16,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+SORIA,MATALEBRERAS,MATALEBRERAS             ,42113,CR N-122 112,I,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+SORIA,SAN LEONARDO DE YAGÜE,SAN LEONARDO DE YAGUE    ,42140,CARRETERA NACIONAL 234 KM. 401,I,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-D: 08:00-22:00,L-D: 08:00-22:00 (A)
+SORIA,ÁGREDA,AGREDA                   ,42100,CARRETERA N-122 KM. 102,I,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-D: 08:00-22:00,L-D: 08:00-22:00 (A)
+SORIA,SORIA,SORIA                    ,42005,"CR N-122, 146",D,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-V: 08:00-21:00,L-V: 08:00-21:00 (A)
+SORIA,SORIA,SORIA                    ,42005,CARRETERA N-122 KM. 147,I,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-D: 07:30-21:30,L-D: 07:30-21:30 (A)
+SORIA,BURGO DE OSMA-CIUDAD DE OSMA,BURGO DE OSMA (EL)       ,42300,"CR N-122, 210",D,23/11/2025 08:25,"1,618",REPSOL,P,dm,L-D: 07:00-23:00,L-D: 07:00-23:00 (A)
+SORIA,SANTA MARÍA DE HUERTA,SANTA MARIA DE HUERTA    ,42260,"AUTOVIA A-2, 180",D,30/11/2025 00:00,"1,629",REPSOL,P,OM,L-V: 07:00-23:00  S: 07:00-21:00  D: 08:00-22:00,L-V: 07:00-23:00 (P)  S: 07:00-21:00 (P)  D: 08:00-22:00 (P)
+SORIA,ARCOS DE JALÓN,MONTUENGA DE SORIA       ,42259,"CR N-2, 174,5",I,30/11/2025 11:00,"1,649",REPSOL,P,dm,L: 06:00-00:00  M-V: 24H  S: 00:00-22:00  D: 08:00-23:00,L: 06:00-23:59 (P)  M-V: 24H (P)  S: 00:00-22:00 (P)  D: 08:00-23:00 (P)

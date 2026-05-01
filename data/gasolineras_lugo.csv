@@ -1,0 +1,22 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:15,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+LUGO,FRIOL,FRIOL                    ,27220,"AVENIDA LUGO, 0",I,30/11/2025 00:00,"1,589",REPSOL,P,OM,L: 07:00-23:00,L: 07:00-23:00 (P)
+LUGO,LUGO,PICATO (EL),27165,"CARRETERA N-540 KM. 10,5",I,30/11/2025 00:00,"1,589",REPSOL,P,OM,L-S: 07:00-23:00  D: 08:00-23:00,No disponible
+LUGO,PEDRAFITA DO CEBREIRO,PEDRAFITA DO CEBREIRO    ,27670,CARRETERA NACIONAL VI KM. 433,D,30/11/2025 00:00,"1,589",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+LUGO,XOVE,XOVE                     ,27870,"CARRETERA CARRETERA DE LA COSTA KM. 97,00",I,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-S: 07:00-23:00,L-S: 07:00-23:00 (A)
+LUGO,LUGO,NADELA                   ,27160,"CARRETERA NACIONAL VI KM. 493,7",I,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+LUGO,MONDOÑEDO,MONDOÑEDO                ,27740,"CL AVENIDA ELADIO LORENZO, 2",I,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+LUGO,CASTRO DE REI,CASTRO DE RIBEIRAS DE LEA,27260,"AVENIDA TERRA CHA, S/N",I,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-S: 07:00-23:00  D: 08:00-23:00,L-S: 07:00-23:00 (P)  D: 08:00-23:00 (P)
+LUGO,XERMADE,CANDAMIL,27832,"CARRETERA CARRETERA GENERAL KM. 32,1",I,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-S: 07:00-23:00,L-S: 07:00-23:00 (A)
+LUGO,CERVO,CERVO                    ,27891,"N-642 km 3,9",D,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-V: 07:00-22:00  S: 08:00-22:00  D: 09:00-22:00,L-V: 07:00-22:00 (P)  S: 08:00-22:00 (P)  D: 09:00-22:00 (P)
+LUGO,LUGO,MUXA DE ABAIXO           ,27192,"CARRETERA NACIONAL 640 KM. 87,400",I,30/11/2025 00:00,"1,619",REPSOL,P,OM,L: 07:00-23:00,L: 07:00-23:00 (P)
+LUGO,PONTENOVA (A),PONTENOVA (A)            ,27720,"VÍA N-640, 36,850",D,29/11/2025 01:30,"1,619",REPSOL,P,dm,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+LUGO,LUGO,LUGO                     ,27003,"AVENIDA LA CORUÑA, 310",D,30/11/2025 17:00,"1,629",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+LUGO,ABADÍN,XESTA (A)                ,27738,"LUGAR ZONA DE PUIDA - PARROQUIA DE GALGAO, S/N",D,26/11/2025 14:34,"1,629",REPSOL,P,dm,L-D: 06:30-23:00,L-D: 06:30-23:00 (P)
+LUGO,FONSAGRADA (A),FONSAGRADA (A)           ,27100,"CARRETERA LU-530 KM. 56,80",D,30/11/2025 11:53,"1,639",REPSOL,P,dm,L-S: 07:00-23:00  D: 08:00-23:00,L-S: 07:00-23:00 (P)  D: 08:00-23:00 (P)
+LUGO,RIBADEO,RIBADEO                  ,27700,"AVENIDA AMERICA, 10",I,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+LUGO,GUITIRIZ,GUITIRIZ                 ,27300,"CR N-6, 539,6",D,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (P)
+LUGO,LUGO,CEAO (O)                 ,27290,"AVENIDA BENIGNO RIVERA, 99",D,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (A)
+LUGO,VILALBA,VILALBA                  ,27800,"AVENIDA TERRA CHA, 164",D,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (P)

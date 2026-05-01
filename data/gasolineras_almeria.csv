@@ -1,0 +1,23 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:13,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+ALMERÍA,NÍJAR,BARRANQUETE (EL)         ,04117,"CARRETERA AL-3201 KM. 6,5",I,30/11/2025 00:00,"1,565",REPSOL,P,OM,L-D: 07:00-22:00,L-D: 07:00-22:00 (A)
+ALMERÍA,MOJÁCAR,MOJACAR                  ,04638,"CR AL-118, 0,6",D,30/11/2025 14:00,"1,565",REPSOL,P,OM,L-D: 06:00-22:00,No disponible
+ALMERÍA,ALMERÍA,ALMERIA                  ,04006,"CL PADRE MENDEZ, S.N.",D,30/11/2025 00:00,"1,569",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+ALMERÍA,GALLARDOS (LOS),GALLARDOS (LOS)          ,04280,"CARRETERA CTRA. NACIONAL 340 KM. 520,700",I,29/11/2025 22:30,"1,569",REPSOL,P,dm,L-D: 07:00-22:00,L-D: 07:00-22:00 (A)
+ALMERÍA,CUEVAS DEL ALMANZORA,PALOMARES                ,04618,"CR ALP-118, 58,4",I,30/11/2025 13:00,"1,569",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+ALMERÍA,VERA,VERA                     ,04620,"CR AL-3327, 3,8",I,30/11/2025 13:15,"1,569",REPSOL,P,dm,L-D: 07:00-11:00,L-D: 07:00-11:00 (A)
+ALMERÍA,VERA,VERA                     ,04620,"CL ANCHA, S.N.",D,29/11/2025 00:00,"1,579",REPSOL,P,OM,L-S: 07:00-21:00  D: 07:00-15:00,L-S: 07:00-21:00 (A)  D: 07:00-15:00 (A)
+ALMERÍA,CUEVAS DEL ALMANZORA,LOBOS (LOS)              ,04619,"BARRIADA LOS LOBOS, 1",I,24/11/2025 22:30,"1,589",REPSOL,P,dm,L-S: 07:00-22:00  D: 08:00-22:00,L-S: 07:00-22:00 (P)  D: 08:00-22:00 (P)
+ALMERÍA,HUÉRCAL-OVERA,HUERCAL-OVERA            ,04600,"CARRETERA CARRETERA NACIONAL 340 KM. 554,1",D,28/11/2025 13:17,"1,599",REPSOL,P,dm,L: 07:00-23:00,L: 07:00-23:00 (A)
+ALMERÍA,MOJONERA (LA),MOJONERA (LA)            ,04745,"N-340 km 420,7",I,30/11/2025 00:00,"1,599",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+ALMERÍA,ALMERÍA,ALMERIA                  ,04008,"AVENIDA FEDERICO GARCIA LORCA, S/N",D,30/11/2025 16:00,"1,605",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+ALMERÍA,TÍJOLA,TIJOLA                   ,04880,"AVENIDA AVD.  JOSE ANTONIO, 18",D,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+ALMERÍA,PULPÍ,PULPI                    ,04640,"CALLE LA GASOLINERA 5, ",I,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-D: 06:00-23:00,L-D: 06:00-23:00 (A)
+ALMERÍA,EJIDO (EL),EJIDO (EL)               ,04700,"AVENIDA OASIS, 260",D,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-D: 06:00-23:00,L-D: 06:00-23:00 (A)
+ALMERÍA,ADRA,ADRA                     ,04770,"CARRETERA N-340 KM. 389,6",D,30/11/2025 00:00,"1,609",REPSOL,P,OM,L: 06:00-22:00,L: 06:00-22:00 (A)
+ALMERÍA,NÍJAR,NIJAR                    ,04100,AUTOVIA E 15 NAC.340 KM. ,I,30/11/2025 00:00,"1,609",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+ALMERÍA,TABERNAS,TABERNAS                 ,04200,CARRETERA N-340A KM. 479,D,20/11/2025 21:40,"1,609",REPSOL,P,dm,L: 06:00-22:00,L: 06:00-22:00 (A)
+ALMERÍA,ROQUETAS DE MAR,ROQUETAS DE MAR          ,04740,"CR  E-15  ,P.K. 429  (N-340 SALIDA",D,30/11/2025 14:00,"1,609",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+ALMERÍA,NÍJAR,SAN ISIDRO DE NIJAR      ,04117,CRTA. DE YRIDA km 27,I,28/11/2025 21:30,"1,619",ESTACION DE SERVICIO REPSOL ** CASI ** ,P,dm,L-D: 06:00-21:30,L-D: 06:00-21:30 (A)

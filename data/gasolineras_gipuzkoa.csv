@@ -1,0 +1,20 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:15,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+GIPUZKOA,IRUN,IRUN                     ,20305,"CL ANTXOTXIPI , 15",D,30/11/2025 16:00,"1,529",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+GIPUZKOA,LEZO,LEZO                     ,20100,"CARRETERA GI 2638 KM. 3,3",N,30/11/2025 14:00,"1,559",GALP,P,OM,L-V: 07:00-22:00  S: 08:00-21:00  D: 09:00-16:00,L-V: 07:00-22:00 (A)  S: 08:00-21:00 (A)  D: 09:00-16:00 (A)
+GIPUZKOA,OLABERRIA,OLABERRIA                ,20212,CARRETERA N-I MADRID-IRUN KM. 416,D,29/11/2025 01:30,"1,629",BP OLABERRIA,P,OM,L-D: 24H,L-D: 24H (P)
+GIPUZKOA,ARRASATE/MONDRAGÓN,ARRASATE/MONDRAGON       ,20500,"CL AVDA. DE GUIPUZCOA, 34",D,30/11/2025 17:00,"1,629",PETRONOR,P,OM,L-S: 06:00-22:00  D: 08:00-20:00,L-S: 06:00-22:00 (A)  D: 08:00-20:00 (A)
+GIPUZKOA,IRUN,IRUN                     ,20304,"AVENIDA IPARRALDE, 42",D,30/11/2025 16:00,"1,629",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+GIPUZKOA,BEASAIN,BEASAIN                  ,20200,"CR GI-632, 1",D,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-S: 05:30-21:30  D: 07:00-21:30,L-S: 05:30-21:30 (A)  D: 07:00-21:30 (A)
+GIPUZKOA,DONOSTIA-SAN SEBASTIÁN,DONOSTIA-SAN SEBASTIAN   ,20009,"CL AVENIDA DE TOLOSA, 188",I,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+GIPUZKOA,BERGARA,BERGARA                  ,20570,"CALLE AMILLAGA, 17",D,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+GIPUZKOA,DONOSTIA-SAN SEBASTIÁN,DONOSTIA-SAN SEBASTIAN   ,20018,"CL DE ZARAUTZ , 136",D,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+GIPUZKOA,USURBIL,AGINAGA                  ,20170,"N-634     (BO. DE AGUINAGA) km 7,6",I,30/11/2025 00:00,"1,649",PETRONOR,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+GIPUZKOA,HERNANI,HERNANI                  ,20120,"CR GI-2132, 0,4",D,30/11/2025 00:00,"1,649",PETRONOR,P,OM,L-V: 06:00-22:00,L-V: 06:00-22:00 (A)
+GIPUZKOA,HERNANI,HERNANI                  ,20120,"CR  GI-2132 P.K. 0,4 M.I.",I,30/11/2025 00:00,"1,649",PETRONOR,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+GIPUZKOA,ELGOIBAR,ELGOIBAR                 ,20870,"CALLE DEBA, 21",I,24/11/2025 13:39,"1,649",REPSOL,P,dm,L-D: 06:00-22:00,L-V: 06:00-22:00 (P)  S-D: 06:00-22:00 (A)
+GIPUZKOA,OIARTZUN,OIARTZUN,20180,"CR N-1, 469,1",I,30/11/2025 17:00,"1,649",REPSOL,P,OM,L-D: 06:00-22:00,L-D: 06:00-22:00 (A)
+GIPUZKOA,HERNANI,HERNANI                  ,20120,AUTOPISTA AP-8 KM. 22,D,30/11/2025 16:00,"1,659",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+GIPUZKOA,HERNANI,HERNANI                  ,20120,AUTOPISTA AP-8 KM. 22,I,30/11/2025 15:00,"1,659",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)

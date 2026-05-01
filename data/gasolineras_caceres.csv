@@ -1,0 +1,15 @@
+Producto:,Diésel renovable,,,,,,,,,,,
+Fecha:,30/11/2025 17:14,,,,,,,,,,,
+Siglas:,"Margen - D: Derecho, I: Izquierdo, N: No aplica    Tipo venta - P: Venta al público en general, R: Venta restringida a socios o cooperativistas  Rem. - OM: Datos procedentes del operador mayorista, dm: Datos procedentes del distribuidor minorista    Tipo servicio - P: Servicio asistido por personal, A: Autoservicio por parte del cliente, con presencia de personal en la instalación, D: Autoservicio por parte del cliente, sin presencia de personal en la instalación",,,,,,,,,,,
+Provincia,Municipio,Localidad,Código postal,Dirección,Margen,Toma de datos,Precio,Rótulo,Tipo venta,Rem.,Horario,Tipo servicio
+CÁCERES,MIAJADAS,MIAJADAS                 ,10100,"CARRETERA N-5 KM. 290,8",I,30/11/2025 00:00,"1,589",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+CÁCERES,TORRE DE SANTA MARÍA,TORRE DE SANTA MARIA     ,10186,"CARRETERA CACERES-MIAJADAS  CC-520 KM. 34,770",D,30/11/2025 00:00,"1,589",REPSOL,P,OM,L-D: 06:30-22:30,L-D: 06:30-22:30 (P)
+CÁCERES,VILLAR DE PLASENCIA,VILLAR DE PLASENCIA      ,10720,"AUTOVIA N-630 KM. 454,3",D,30/11/2025 00:00,"1,629",CAMPSA,P,OM,L-D: 07:00-23:00,L-D: 07:00-23:00 (A)
+CÁCERES,AHIGAL,AHIGAL                   ,10650,CARRETERA CCL KM. 1,I,24/11/2025 11:19,"1,629",CAMPSA,P,dm,L: 07:00-22:00,L: 07:00-22:00 (A)
+CÁCERES,CÁCERES,VALDESALOR               ,10164,AUTOVIA A-66 KM. 564,D,30/11/2025 00:00,"1,629",REPSOL,P,OM,L: 06:30-22:30,L: 06:30-22:30 (A)
+CÁCERES,ZARZA DE GRANADILLA,ZARZA DE GRANADILLA      ,10710,"CARRETERA 513 KM. 96,8",I,24/11/2025 11:18,"1,629",CAMPSA,P,dm,L: 07:00-22:00,L: 07:00-22:00 (A)
+CÁCERES,ALMARAZ,ALMARAZ                  ,10350,AUTOVIA A-5 KM. 200,D,28/11/2025 00:00,"1,629",REPSOL,P,dm,L-D: 24H,L-D: 24H (A)
+CÁCERES,NAVALMORAL DE LA MATA,NAVALMORAL DE LA MATA    ,10300,"CARRETERA MADRID-LISBOA KM. 180,800",I,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 06:00-00:00,L-D: 06:00-23:59 (A)
+CÁCERES,TRUJILLO,TRUJILLO                 ,10200,"CR A-5 P.K. 240,00 I",I,29/11/2025 00:00,"1,639",REPSOL,P,dm,L-D: 24H,L-D: 24H (A)
+CÁCERES,MALPARTIDA DE PLASENCIA,MALPARTIDA DE PLASENCIA  ,10680,CARRETERA A-66 KM. 494,D,30/11/2025 17:00,"1,639",REPSOL,P,OM,L-D: 24H,L-D: 24H (A)
+CÁCERES,PLASENCIA,PLASENCIA                ,10600,CARRETERA N-630 KM. 490,D,30/11/2025 00:00,"1,639",REPSOL,P,OM,L-V: 06:30-22:00  S-D: 07:00-22:00,L-V: 06:30-22:00 (P)  S-D: 07:00-22:00 (P)
